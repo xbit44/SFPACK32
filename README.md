@@ -1,5 +1,9 @@
 # SFPACK32 v0.6.0 Beta 1
 
+> For future builds, use the [XP build procedure](source/xp/README.md)
+> and [Windows tests](source/README_BUILDING.md#future-win32-builds). The version,
+> hashes and release results below refer to the published beta.
+
 Reclaim space in Spitfire v3.7 message bases by removing messages already
 marked deleted. SFPACK32 checks the selected conferences, stages new DAT,
 PTR and IDX files, verifies a backup and checks the result after packing.

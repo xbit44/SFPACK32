@@ -1,0 +1,57 @@
+{
+  "name": "SFPACK32",
+  "exe": "bin/SFPACK32.EXE",
+  "build": "sh build/build-win32.sh",
+  "tests": "sh xp/test.sh",
+  "inputs": [
+    "src",
+    "build/build-win32.sh",
+    "build/kernel32.def",
+    "build/fix-import-names.py",
+    "build/build-host.sh",
+    "tests"
+  ],
+  "subsystem": 3,
+  "dynamic_base": true,
+  "sections": [
+    ".text",
+    ".rdata",
+    ".data",
+    ".reloc"
+  ],
+  "imports": {
+    "KERNEL32.DLL": [
+      "CloseHandle",
+      "CreateDirectoryA",
+      "CreateFileA",
+      "CreateToolhelp32Snapshot",
+      "DeleteFileA",
+      "ExitProcess",
+      "FindClose",
+      "FindFirstFileA",
+      "FindNextFileA",
+      "FlushFileBuffers",
+      "GetCommandLineA",
+      "GetConsoleMode",
+      "GetConsoleScreenBufferInfo",
+      "GetCurrentDirectoryA",
+      "GetFileAttributesA",
+      "GetFileSize",
+      "GetLastError",
+      "GetLocalTime",
+      "GetProcessHeap",
+      "GetStdHandle",
+      "HeapAlloc",
+      "HeapFree",
+      "MoveFileExA",
+      "Process32First",
+      "Process32Next",
+      "ReadConsoleInputA",
+      "ReadFile",
+      "SetConsoleCtrlHandler",
+      "SetFilePointer",
+      "SetLastError",
+      "WriteFile"
+    ]
+  }
+}

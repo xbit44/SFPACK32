@@ -1,2 +1,3 @@
 # Keep DOS text, Unix scripts and packaged fixtures byte-for-byte intact.
 * -text
+*.bat whitespace=cr-at-eol
