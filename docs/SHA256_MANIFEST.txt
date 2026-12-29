@@ -1,0 +1,25 @@
+SFPACK32 v0.6.0 Beta 1 - Package SHA-256 Manifest
+=================================================
+
+This manifest covers every packaged file except docs\SHA256_MANIFEST.txt.
+
+0476793509f9f9a3a42fb260492f02206cd0c91951aea0e7edcba3245e3defe4  FILE_ID.DIZ
+8af14c2f67c114010d86ac9a54bb9666ec53cd1e2a99d420777c97b013b04a05  README.txt
+a44b495e51ef3baa3a7964f9c56d365fb50083d28d9c1632748c5154f84c7991  SFPACK32.EXE
+3c6fc3602501640b18202c0f37dab9fbf2dc4e279d4cf6bacb33ddda711fd69f  docs\BETA_TESTING.txt
+ba2f4a1baf63d8f2a9a45b5b34a1018ee5204b0833b52308883c3cb50ea1f2f3  docs\KNOWN_LIMITATIONS.txt
+359a73404e27758fce5a20999da95d32c3c0270e60291bb3994928abd9000583  docs\SAFETY_AND_BACKUPS.txt
+95da58de15f6062b10dadc97b2f27d312773a4e1dedb147c199f98e1bf54ab57  docs\WHATS_NEW.txt
+a0b99f2a6fb838a7602a706817015f516612582500926bcaa0a7dabf48d405d5  source\BUILD_TRANSCRIPT.TXT
+e17f7034029758259bd153ff562af8a689ebeb9c43585d0c47a3bd048494b306  source\DEPENDENCIES.TXT
+14aef70d8109ce521084d9df50c06b6a7f0251fce611c802b73e2814b75bbfcc  source\PE_VALIDATION.TXT
+2128eea86397830d7cebbd353a02fbcdb6892f834bc5a6ff2fe62ed39db47353  source\README.md
+1a39287b39572c048bac835a6f2a8ace867209c2e1bf8d420fa91407b57af450  source\README_BUILDING.md
+758c9713d7e1f9bede86754142bc1be60d3541c4e12537d6fe60bbafdba8eb04  source\build\build-host.sh
+4b4380b06affd61034c91599a0b841a22df5fbfebc7d27c982f0b405159968d6  source\build\build-win32-clang.bat
+365ad1da0e590677fd5e654766b5c949302df89a19193d2a0e5520f4bdccf5dc  source\build\build-win32.sh
+f114bdaec5b0e542710c68ac26d7e3e114cfb35a4b7eae1b47627b29f63496d1  source\build\fix-import-names.py
+c7459d0948af86d1deb0a49d5cc636f675848d3135af12f03c0319d3bece9418  source\build\kernel32.def
+229c6f0b55198e881f07d0dcae54e3e1ede8180fbb10a6498fac7a1231ab9c2c  source\src\sfpack32.c
+8e3dde638049da25ab765d8da033aa155194b47d84e0bd37a4d727f9692dc4af  source\tests\README.md
+03feffea42f4dff21d33257037f7042db94b54f6f6cacb2ebef8bb86c9a241bd  source\tests\check_release.py

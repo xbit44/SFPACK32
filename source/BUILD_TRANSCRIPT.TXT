@@ -1,0 +1,43 @@
+SFPACK32 v0.6.0 Beta 1 - Build Transcript
+=========================================
+
+WORKING DIRECTORY
+-----------------
+
+  source
+
+HOST BUILD
+----------
+
+  ./build/build-host.sh
+
+Script command:
+
+  cc -std=c99 -O2 -Wall -Wextra -Werror \
+     -o bin/sfpack32-host src/sfpack32.c
+
+Result: PASS, no warnings or errors.
+
+WIN32 BUILD
+-----------
+
+  ./build/build-win32.sh
+
+Literal compiler command from the script:
+
+  /usr/local/swift/usr/bin/clang-cl \
+    --target=i686-pc-windows-msvc \
+    /nologo /c /TC /O2 /GS- /Gs9999999 /W4 /WX \
+    /D_WIN32 /DWIN32 /D_WIN32_WINNT=0x0501 \
+    /clang:-fno-builtin \
+    /Fobuild/obj/sfpack32.obj src/sfpack32.c
+
+Literal linker command from the script:
+
+  /usr/local/swift/usr/bin/lld-link \
+    /nologo /machine:x86 /subsystem:console,5.01 \
+    /entry:mainCRTStartup /nodefaultlib /opt:ref /opt:icf \
+    /out:bin/SFPACK32.EXE \
+    build/obj/sfpack32.obj build/obj/kernel32.lib
+
+Result: PASS, no warnings or errors.

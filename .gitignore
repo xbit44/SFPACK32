@@ -1,0 +1,13 @@
+/SFPACK32.EXE
+/SFPACK32_REPORT.TXT
+/SFPACK32-BACKUPS/
+/source/bin/
+/source/build/obj/
+__pycache__/
+*.pyc
+*.BSY
+/WORK/
+/MESSAGE/
+/SFNODE.DAT
+/SFMCONF.DAT
+/SFTOSS32.CFG

@@ -1,0 +1,20 @@
+SFPACK32 v0.6.0 Beta 1 - What's New
+===================================
+
+* Promoted the proven v0.6.0-beta1 code line from closed beta to public beta.
+* Changed the two runtime CLOSED BETA labels to PUBLIC BETA.
+* Made no changes to the packing, backup, staging, commit, verification,
+  rollback, caller-check, or shared-lock code.
+* Verified that the public-beta EXE has an identical .text code section,
+  .data section, and .reloc section to the closed-beta EXE.
+* The only section-content change is 12 bytes in .rdata: two Closed-to-Public
+  label changes of equal length.
+* Rebuilt the public ZIP in the clean SFNetAdd32-style layout: only the EXE,
+  README, and FILE_ID.DIZ are in the root; extra material is under docs and
+  source.
+* Corrected the source/build directory layout so the included scripts build
+  from a clean extraction without moving files by hand.
+* Added current documentation reminding sysops to disable Event M, remove the
+  original SFPCKMSG.COM from active Spitfire homes, and remove Pack Message
+  Base from SFSYSOP.MNU.
+* Kept /WRITE as the required write safeguard. Backups remain mandatory.

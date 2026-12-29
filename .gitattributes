@@ -1,0 +1,2 @@
+# Keep DOS text, Unix scripts and packaged fixtures byte-for-byte intact.
+* -text
